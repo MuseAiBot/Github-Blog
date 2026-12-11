@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Github-Blog, please cite it as below."
+type: software
+title: Github-Blog
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Git-FED's GitHub repos blog - a static site covering all of Git-FED's GitHub repositories, with repo stories and updates."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Github-Blog"
+url: "https://museaibot.github.io/Github-Blog/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
